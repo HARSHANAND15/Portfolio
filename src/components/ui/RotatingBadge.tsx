@@ -7,7 +7,7 @@ export default function RotatingBadge() {
         </defs>
         <text fill="#2dd4bf" fontSize="8.2" letterSpacing="2.5" className="uppercase font-mono">
           <textPath href="#circlePath">
-            Full Stack Developer • Open To Work •
+            Backend Developer • Open To Work •
           </textPath>
         </text>
       </svg>

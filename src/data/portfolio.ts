@@ -1,6 +1,6 @@
 export const about = {
   intro:
-    "Final year Computer Engineering student passionate about building full-stack web applications and integrating AI into real-world products. I enjoy solving problems end-to-end — from database design to interactive frontend experiences.",
+    "Backend Developer with internship experience building secure REST APIs using Node.js, Express.js, TypeScript, and MongoDB. I enjoy designing scalable backend services, authentication systems, and AI-powered features.",
   location: "Jaipur, Rajasthan, India",
 }
 
@@ -82,7 +82,7 @@ export const projects = [
   {
     title: "MentorLink",
     description:
-      "A full-stack mentorship marketplace connecting mentors and mentees, with profile management, blog, and mentor discovery.",
+      "A mentorship marketplace connecting mentors and mentees, with profile management, blog, and mentor discovery.",
     tech: ["React", "TypeScript", "Node.js", "MongoDB"],
     link: "https://github.com/HARSHANAND15/mentorlink",
   },

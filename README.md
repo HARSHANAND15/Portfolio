@@ -129,5 +129,5 @@ This project is licensed under the MIT License — see the [LICENSE](./LICENSE) 
 ## Author
 
 **Harsh Anand**
-Full Stack Developer
+Backend Developer
 [GitHub](https://github.com/HARSHANAND15)

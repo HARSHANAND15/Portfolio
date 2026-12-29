@@ -24,7 +24,7 @@ export default function About() {
                     <path id="aboutCirclePath" d="M 50,50 m -38,0 a 38,38 0 1,1 76,0 a 38,38 0 1,1 -76,0" />
                   </defs>
                   <text fill="#2dd4bf" fontSize="7.5" letterSpacing="1.5" className="uppercase font-mono">
-                    <textPath href="#aboutCirclePath">Harsh Anand • Full Stack •</textPath>
+                    <textPath href="#aboutCirclePath">Harsh Anand • Backend Developer •</textPath>
                   </text>
                 </svg>
                 <span className="text-teal-400 text-sm font-bold">HA</span>
